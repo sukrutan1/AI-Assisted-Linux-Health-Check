@@ -1,0 +1,29 @@
+========================================
+Linux Incident Triage Report
+========================================
+Full Name: Sukru Tan
+Timestamp: 2026-12-21T14:08:54Z
+Hostname: ip-172-31-26-107
+Target Service: nginx
+Target URL: http://localhost
+
+[PASS] Nginx service is active
+[PASS] Port 80 is listening
+[PASS] Local HTTP check returned status 200
+[PASS] Root disk usage is 66%
+[PASS] Available memory is 553 MB
+
+Recent Nginx service logs (last 5 lines):
+  Dec 21 13:44:21 ip-172-31-26-107 systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+  Dec 21 13:44:21 ip-172-31-26-107 systemd[1]: nginx.service: Deactivated successfully.
+  Dec 21 13:44:21 ip-172-31-26-107 systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+  Dec 21 14:07:50 ip-172-31-26-107 systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+  Dec 21 14:07:50 ip-172-31-26-107 systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+
+Summary:
+PASS: 5
+WARN: 0
+FAIL: 0
+Overall Status: HEALTHY
+Script Exit Code: 0
+Report File: /home/ubuntu/week-03-agentic-linux/reports/linux-health-report.txt
